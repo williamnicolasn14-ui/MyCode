@@ -1,0 +1,30 @@
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.exe.config
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.exe
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.pdb
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.AssemblyReference.cache
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\obj\Debug\GeometryDashV3._2.Properties.Resources.resources
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.GenerateResource.cache
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.CoreCompileInputs.cache
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.exe
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.pdb
+C:\Users\eric_\source\repos\GeometryDashV3.2\GeometryDashV3.2\obj\Debug\GeometryDashV3._2.GeometryDashV32.resources
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.exe.config
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.exe
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.pdb
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.AssemblyReference.cache
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3._2.GeometryDashV32.resources
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3._2.Properties.Resources.resources
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.GenerateResource.cache
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.CoreCompileInputs.cache
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.exe
+C:\Users\eric_\source\repos\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.pdb
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.exe.config
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.exe
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\bin\Debug\GeometryDashV3.2.pdb
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.AssemblyReference.cache
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3._2.GeometryDashV32.resources
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3._2.Properties.Resources.resources
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.GenerateResource.cache
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.csproj.CoreCompileInputs.cache
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.exe
+D:\GeometryDashV3.2 - William\GeometryDashV3.2\obj\Debug\GeometryDashV3.2.pdb
